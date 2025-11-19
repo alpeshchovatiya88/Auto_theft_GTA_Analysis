@@ -29,7 +29,8 @@ Columns: 14
 
 ## Image1: PowerBI Dashboard - Auto theft in GTA from 2013 - 2023
 This PowerBI Dashboard shows Top Divisions, Top Locations, Top Premises type, and Top Neighbourhood for Auto theft in Greater Toronto Area from year 2013 to 2023. 
-<img width="1107" height="613" alt="Screenshot (1062)" src="https://github.com/user-attachments/assets/8ef64236-65f5-4db6-a616-10756d94a3fe" />
+<img width="1107" height="613" alt="Screenshot (1062)" src="https://github.com/user-attachments/assets/da589441-d723-427b-b198-30d09a8b7b67" />
+
 
 
 ## Image2: Auto theft in GTA from 2013 - 2023
