@@ -35,19 +35,23 @@ This PowerBI Dashboard shows Top Divisions, Top Locations, Top Premises type, an
 
 ## Image2: Auto theft in GTA from 2013 - 2023
 This Line chart shows Auto theft in Greater Toronto Area from year 2013 to 2023. 
-<img width="769" height="546" alt="Auto Theft in GTA (2013 to 2023)" src="https://github.com/user-attachments/assets/1b2bfac3-15df-4b9b-bc2a-72d86f5d39ff" />
+<img width="769" height="546" alt="Auto Theft in GTA (2013 to 2023)" src="https://github.com/user-attachments/assets/6672208e-1b14-4579-9885-482edf910834" />
+
 
 
 ## Image3: Top 10 Locations for Auto theft
 This Bar chart shows Top 10 Locations for Auto theft from year 2013 to 2023.
-<img width="793" height="504" alt="Top 10 Locations - Auto theft" src="https://github.com/user-attachments/assets/c50abe07-ca50-48e4-934e-75f095a29cd7" />
+<img width="793" height="504" alt="Top 10 Locations - Auto theft" src="https://github.com/user-attachments/assets/98084577-1a9b-4bc9-b5be-4cdd14928eb7" />
+
 
 
 ## Image4: Top N years for different Neighbourhoods
 This Stacked Bar chart shows Top N years for different Neighbourhoods. 
-<img width="874" height="580" alt="Top N Years - Different Neighbourhood" src="https://github.com/user-attachments/assets/fe7a8e91-ee88-46ed-8a97-d8ba44255101" />
+<img width="874" height="580" alt="Top N Years - Different Neighbourhood" src="https://github.com/user-attachments/assets/4055713e-957c-4abe-9d86-93e21d114425" />
+
 
 
 ## Image5: Auto theft by different Premises types
 This Pie Chart shows Auto theft by different Premises types.
-<img width="812" height="563" alt="Auto theft by different Premises Types" src="https://github.com/user-attachments/assets/a661de3a-53a2-4322-a118-4c3e610f4080" />
+<img width="812" height="563" alt="Auto theft by different Premises Types" src="https://github.com/user-attachments/assets/77c1092a-7c73-4311-b068-3d22f4e500c4" />
+
